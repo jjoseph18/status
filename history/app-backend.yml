@@ -1,7 +1,7 @@
 url: https://cmsptjagsazpsordgoxu.supabase.co/functions/v1/health
-status: up
-code: 200
-responseTime: 1242
-lastUpdated: 2026-12-11T03:49:44.899Z
+status: down
+code: 503
+responseTime: 1181
+lastUpdated: 2026-12-11T19:17:48.827Z
 startTime: 2026-08-12T02:10:03.664Z
 generator: Upptime <https://github.com/upptime/upptime>
