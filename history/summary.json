@@ -4,17 +4,17 @@
     "url": "https://cmsptjagsazpsordgoxu.supabase.co/functions/v1/health",
     "icon": "https://icons.duckduckgo.com/ip3/cmsptjagsazpsordgoxu.supabase.co.ico",
     "slug": "app-backend",
-    "status": "down",
-    "uptime": "81.04%",
-    "uptimeDay": "56.29%",
-    "uptimeWeek": "81.75%",
-    "uptimeMonth": "95.80%",
-    "uptimeYear": "81.04%",
-    "time": 412,
-    "timeDay": 1096,
-    "timeWeek": 909,
-    "timeMonth": 774,
-    "timeYear": 412,
+    "status": "up",
+    "uptime": "80.65%",
+    "uptimeDay": "40.27%",
+    "uptimeWeek": "73.21%",
+    "uptimeMonth": "93.84%",
+    "uptimeYear": "80.65%",
+    "time": 413,
+    "timeDay": 778,
+    "timeWeek": 950,
+    "timeMonth": 775,
+    "timeYear": 413,
     "dailyMinutesDown": {
       "2026-09-04": 353,
       "2026-09-03": 1440,
@@ -39,9 +39,10 @@
       "2026-08-15": 1440,
       "2026-08-14": 1440,
       "2026-08-13": 1293,
-      "2026-12-13": 118,
+      "2026-12-13": 630,
       "2026-12-12": 1440,
-      "2026-12-11": 282
+      "2026-12-11": 282,
+      "2026-12-14": 349
     }
   },
   {
@@ -56,9 +57,9 @@
     "uptimeMonth": "100.00%",
     "uptimeYear": "100.00%",
     "time": 262,
-    "timeDay": 165,
+    "timeDay": 121,
     "timeWeek": 152,
-    "timeMonth": 176,
+    "timeMonth": 174,
     "timeYear": 262,
     "dailyMinutesDown": {}
   }
